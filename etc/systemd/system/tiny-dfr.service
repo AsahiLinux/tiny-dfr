@@ -13,7 +13,6 @@ ProtectSystem=strict
 ProtectHome=true
 PrivateTmp=true
 PrivateIPC=true
-ProtectKernelTunables=true
 ProtectKernelModules=true
 ProtectKernelLogs=true
 ProtectControlGroups=strict
